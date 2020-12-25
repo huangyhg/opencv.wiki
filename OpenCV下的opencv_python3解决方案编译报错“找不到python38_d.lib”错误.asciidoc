@@ -8,6 +8,7 @@ https://github.com/huangyhg/cpython.git
 7. Use CMake to generate openCV solution
 
 ![image](https://img-blog.csdnimg.cn/20201225105846689.png）
+
 8. build openCV with x64&debug
 
 Build started...
