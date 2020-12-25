@@ -18,5 +18,5 @@ Build started...
 2>opencv_python3.vcxproj -> D:\opencv\debugX64\lib\python3\Debug\cv2.cp38-win_amd64.pyd
 
 ========== Build: 2 succeeded, 0 failed, 40 up-to-date, 0 skipped ==========
-image::https://github.com/huangyhg/opencv/blob/08d47ff987f6358ca7c23f6eedc0024ab04c3f93/help/cmake.png[CMake]
+ 
 
