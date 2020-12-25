@@ -1,4 +1,4 @@
-1. fork python git
+image::https://img-blog.csdnimg.cn/20201225105846689.png[link]1. fork python git
 https://github.com/huangyhg/cpython.git
 2. update to 3.8 branch
 3. run cpython\PCbuild\build.dat
