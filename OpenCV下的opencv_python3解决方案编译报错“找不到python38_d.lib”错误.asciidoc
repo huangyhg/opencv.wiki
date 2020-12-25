@@ -6,6 +6,7 @@ https://github.com/huangyhg/cpython.git
 5. build python project with x64&debug
 6. copy python38_d.lib to C:/ProgramData/Anaconda3GPU/libs
 7. Use CMake to generate openCV solution
+https://img-blog.csdnimg.cn/20201225105846689.png[CMake]
 8. build openCV with x64&debug
 
 Build started...
