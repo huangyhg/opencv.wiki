@@ -1,12 +1,12 @@
 1. fork python git
-https://github.com/huangyhg/cpython.git
+- https://github.com/huangyhg/cpython.git
 2. update to 3.8 branch
 3. run cpython\PCbuild\build.dat
 4. open cpython\PCbuild\python.vcxproj in VS 2019
 5. build python project with x64&debug
 6. copy python38_d.lib to C:/ProgramData/Anaconda3GPU/libs
 7. Use CMake to generate openCV solution
-https://img-blog.csdnimg.cn/20201225105846689.png
+shown in https://img-blog.csdnimg.cn/20201225105846689.png
 
 8. build openCV with x64&debug
 
